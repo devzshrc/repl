@@ -4,5 +4,7 @@ node_modules/
 
 backend/.env
 backend/projects/
+backend/data/
 frontend/.env
-frontend/dist/
+frontend/.next/
+frontend/out/

@@ -4,7 +4,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "bun --watch src/index.js"
+    "dev": "bun --watch src/index.js",
+    "test": "bun test"
   },
   "keywords": [],
   "author": "",
